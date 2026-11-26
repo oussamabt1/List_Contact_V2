@@ -1,0 +1,22 @@
+[
+    {
+        "merged": "com.example.contacts.app-debug-35:/layout_activity_detail.xml.flat",
+        "source": "com.example.contacts.app-main-37:/layout/activity_detail.xml"
+    },
+    {
+        "merged": "com.example.contacts.app-debug-35:/layout_activity_main.xml.flat",
+        "source": "com.example.contacts.app-main-37:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.example.contacts.app-debug-35:/layout_item_contact.xml.flat",
+        "source": "com.example.contacts.app-main-37:/layout/item_contact.xml"
+    },
+    {
+        "merged": "com.example.contacts.app-debug-35:/drawable_ic_person.xml.flat",
+        "source": "com.example.contacts.app-main-37:/drawable/ic_person.xml"
+    },
+    {
+        "merged": "com.example.contacts.app-debug-35:/xml_file_paths.xml.flat",
+        "source": "com.example.contacts.app-main-37:/xml/file_paths.xml"
+    }
+]
